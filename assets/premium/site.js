@@ -10,6 +10,7 @@
 
   // Reviewed owner footage; brand films are explicitly identified.
   const videos = [
+{"id": "jaecoo8", "file": "assets/premium/jaecoo8-installation.mp4", "poster": "assets/premium/jaecoo8-atelier.jpg", "filter": "jaecoo", "category": "JAECOO 8 · התקנה ומולטימדיה", "title": "JAECOO 8. עולם אחר מבפנים.", "subtitle": "האפליקציות והממשק על המסך המקורי", "duration": "0:21", "caption": "הצצה לחבילת CockpitPro ב־JAECOO 8: מסך האפליקציות וממשק המולטימדיה. האפשרויות משתנות לפי דגם וגרסת מערכת. צפייה בווידאו כשהרכב חונה."},
   {
     "id": "skywell-et5",
     "file": "assets/premium/installations/skywell-et5.mp4",
