@@ -1,0 +1,95 @@
+WEBVTT
+
+1
+00:00:00.150 --> 00:00:06.790
+Here's how to use your ADB authorization files on a supported Chery family
+infotainment system.
+
+2
+00:00:06.790 --> 00:00:09.003
+Park safely before you start.
+
+3
+00:00:09.883 --> 00:00:11.646
+Open Settings, then System.
+
+4
+00:00:11.646 --> 00:00:18.256
+Depending on your screen, tap Version information, the corner icon, or
+About around ten times.
+
+5
+00:00:18.256 --> 00:00:22.662
+Open VERSION INFO and record your fifteen digit Product ID.
+
+6
+00:00:23.350 --> 00:00:26.300
+Download the ZIP file delivered to your email.
+
+7
+00:00:26.300 --> 00:00:28.144
+Extract it on your computer.
+
+8
+00:00:28.144 --> 00:00:31.094
+Use the files on the date you selected.
+
+9
+00:00:31.950 --> 00:00:38.315
+Copy both files, adbauth.key and svtasklist.flag, directly to the USB
+drive.
+
+10
+00:00:38.315 --> 00:00:41.209
+Keep them outside any folder.
+
+11
+00:00:42.083 --> 00:00:47.376
+With the infotainment system on, insert the drive into the car's data USB
+port.
+
+12
+00:00:47.376 --> 00:00:51.534
+In the example shown, this is the lower USB A port.
+
+13
+00:00:52.417 --> 00:00:54.381
+Watch the main screen immediately.
+
+14
+00:00:54.381 --> 00:00:59.094
+A brief message should appear with Chinese characters and the letters ADB.
+
+15
+00:00:59.950 --> 00:01:02.005
+Remove and reinsert the drive.
+
+16
+00:01:02.005 --> 00:01:07.758
+If you cannot confirm success, check your Product ID and date, then contact
+support.
+
+17
+00:01:08.617 --> 00:01:13.542
+According to the guide, ADB stays enabled until the infotainment system
+reboots.
+
+18
+00:01:13.542 --> 00:01:17.235
+The key files work only on their selected date.
+
+19
+00:01:18.117 --> 00:01:19.375
+Correct Product ID.
+
+20
+00:01:19.375 --> 00:01:20.214
+Correct date.
+
+21
+00:01:20.214 --> 00:01:22.732
+Both files in the USB root.
+
+22
+00:01:22.732 --> 00:01:24.410
+Then watch for ADB.

@@ -1,7 +1,7 @@
 'use strict';
 (() => {
   const contact = { international: '972506530471', national: '0506530471', label: '050-653-0471' };
-  const defaultMessage = 'שלום CockpitPro, אשמח לפרטים על שדרוג המולטימדיה ברכב שלי.';
+  const defaultMessage = 'שלום jaecoo adb keys, אשמח לפרטים על שדרוג המולטימדיה ברכב שלי.';
   const waUrl = message => `https://wa.me/${contact.international}?text=${encodeURIComponent(message)}`;
   document.querySelectorAll('[data-whatsapp]').forEach(a => { a.href = waUrl(defaultMessage); });
   document.querySelectorAll('[data-wa-message]').forEach(a => { a.href = waUrl(a.dataset.waMessage); });
@@ -139,13 +139,13 @@
   },
   {
     "id": "voyah",
-    "file": "assets/premium/voyah-500-brand-film.mp4",
+    "file": "assets/premium/voyah-showcase.mp4",
     "poster": "assets/premium/voyah-500-poster.jpg",
     "filter": "brand",
     "category": "VOYAH · סרטון תדמית",
     "title": "VOYAH. חוויית CockpitPro.",
     "subtitle": "סרטון התדמית המעודכן לחבילת ההתקנה",
-    "duration": "0:24",
+    "duration": "0:19",
     "caption": "סרטון תדמית של CockpitPro ל־VOYAH. התאמת חבילת האפליקציות נבדקת לפי דגם הרכב וגרסת המערכת."
   }
 ];
@@ -198,5 +198,5 @@
   const note=document.getElementById('brand-note');
   brand.addEventListener('change',()=>{const driver=['צ׳רי','אומודה','ג׳אקו'].includes(brand.value);note.classList.toggle('driver',driver);note.textContent=driver?'כולל בדיקת התאמה לאפליקציית הגדרות נהג בדגם שלכם.':brand.value==='סקייוול'?'חבילת מולטימדיה ל־SKYWELL ET5, לפי גרסת המערכת.':'נתאים חבילת מולטימדיה לרכב שלכם, בהתאם לדגם ולגרסת המערכת.';});
   document.querySelectorAll('[data-contact-brand]').forEach(link=>link.addEventListener('click',()=>{brand.value=link.dataset.contactBrand;form.elements.model.value=link.dataset.contactModel||'';brand.dispatchEvent(new Event('change'));}));
-  form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const values=new FormData(form);const message=`שלום CockpitPro, אשמח לשדרג את המולטימדיה ברכב שלי.\nמותג: ${values.get('brand')}\nדגם: ${String(values.get('model')).trim()}\nשנת ייצור: ${values.get('year')}\nעיר: ${String(values.get('city')).trim()}\nאשמח לפרטים על החבילה ב־500 ₪ בתשלום חד־פעמי לכל החיים.`;window.location.assign(waUrl(message));});
+  form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const values=new FormData(form);const message=`שלום jaecoo adb keys, אשמח לשדרג את המולטימדיה ברכב שלי.\nמותג: ${values.get('brand')}\nדגם: ${String(values.get('model')).trim()}\nשנת ייצור: ${values.get('year')}\nעיר: ${String(values.get('city')).trim()}\nאשמח לפרטים על חבילת CockpitPro המלאה כולל מפתחות ADB ב־$120 בתשלום חד־פעמי לכל החיים.`;window.location.assign(waUrl(message));});
 })();
