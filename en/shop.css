@@ -1,0 +1,61 @@
+body{font-family:Heebo,Arial,sans-serif}
+.eyebrow{text-align:left}
+.nav nav,.shop-footer{display:flex;gap:30px;align-items:center;font-size:15px;color:#c4c8d1}
+.nav nav a:hover,.shop-footer a:hover{color:white}
+.shop-hero{position:relative;isolation:isolate;overflow:hidden;background:#08090b;border-bottom:1px solid var(--line)}
+.vehicle{position:absolute;z-index:-2;inset:0 0 0 auto;width:72%;height:100%;object-fit:cover;object-position:center 47%}
+.shop-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#08090b 0%,#08090bf5 27%,#08090b00 70%),linear-gradient(0deg,#08090bb0,transparent 32%)}
+.shop-hero .wrap{padding-block:clamp(72px,8vw,130px)}
+#shop-title{font-size:clamp(78px,7.5vw,115px);letter-spacing:-.055em;line-height:1;font-weight:600;margin:0;color:white}
+#shop-title em{font-style:normal;background:linear-gradient(155deg,#fff 15%,#9da2ac 85%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.shop-lead{font-size:22px;max-width:435px;font-weight:300;line-height:1.55;color:#dddfe4;margin-top:26px}
+.shop-prices{color:#c5c9d0;font-size:16px;margin-top:18px}
+.shop-prices b{font-weight:600;color:white}
+.shop-actions{display:flex;gap:25px;align-items:center;margin-top:27px;flex-wrap:wrap}
+.shop-section{padding-block:clamp(64px,7vw,100px);border-bottom:1px solid var(--line)}
+.options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.option{background:#101216;border:1px solid var(--line);padding:clamp(19px,2.3vw,38px);border-radius:8px;display:flex;flex-direction:column;gap:18px}
+.option:target{border-color:#8bd9c1}
+.option h3{font-size:clamp(20px,1.8vw,25px);letter-spacing:-.04em}
+.option strong{font-size:clamp(48px,5vw,75px);letter-spacing:-.055em;line-height:1.12;font-weight:400}
+.option p,.demo p:not(.eyebrow),.shop-note,figcaption{color:#b7bdc8;line-height:1.7;font-size:17px}
+.option .button{margin-top:auto;padding:12px 10px}
+.option .button svg{color:#90ddc8;width:22px;height:22px}
+.shop-note,figcaption{font-size:14px;color:#a1a9b6;margin-top:19px;max-width:770px}
+.demo{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:56px}
+.demo>div{max-width:610px}
+.demo p:not(.eyebrow){margin-top:22px}
+.demo .button{margin-top:32px}
+.demo figure{margin:0;text-align:center}
+.demo video{display:block;width:min(100%,300px);height:auto;aspect-ratio:478/850;border-radius:10px;object-fit:cover;margin:auto;background:#111}
+.shop-footer{padding-block:45px;flex-wrap:wrap}
+.shop-footer .brand{margin-right:auto;color:white}
+.faq-list summary{gap:10px}
+@media(max-width:1000px){
+ .nav nav{display:none}
+ .options{grid-template-columns:1fr}
+ .option{display:grid;grid-template-columns:1fr auto;align-items:center}
+ .option strong{font-size:44px;text-align:right}
+ .option p{max-width:480px}
+ .demo{gap:32px}
+}
+@media(max-width:760px){
+ .shop-hero .wrap{padding-block:46px 280px}
+ .shop-hero::before{background:linear-gradient(180deg,#08090b 0%,#08090b 41%,#08090b8a 60%,transparent 78%,#08090b8a 100%)}
+ .vehicle{inset:auto 0 0;width:100%;height:380px;object-position:center 47%}
+ #shop-title{font-size:clamp(62px,15vw,82px)}
+ .shop-lead{font-size:18px;margin-top:19px;max-width:460px}
+ .shop-prices{font-size:14px;line-height:1.7}
+ .shop-actions{gap:8px 20px;margin-top:22px}
+ .shop-actions .button{font-size:14px;min-height:46px;padding:11px 13px}
+ .shop-actions .button-text{padding-inline:0}
+ .option{gap:12px}
+ .option p,.option .button{grid-column:1/-1}
+ .option p{font-size:16px}
+ .option strong{font-size:36px}
+ .shop-section h2{font-size:36px;line-height:1.15}
+ .demo{grid-template-columns:1fr}
+ .demo .button{width:100%;font-size:15px}
+ .shop-footer{gap:19px}
+ .shop-footer .brand{flex-basis:100%}
+}

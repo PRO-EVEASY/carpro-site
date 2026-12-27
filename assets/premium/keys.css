@@ -43,3 +43,35 @@
   .studio-prices .key-offer b{font-size:20px}
   .brand,.brand>span{font-size:18px}
 }
+
+/* Search landing pages */
+.header .language-link{font-size:14px;color:#c6c9d2;letter-spacing:.6px;text-underline-offset:5px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.language-link:hover{color:#fff;text-decoration:underline}
+.hero #hero-title{font-size:clamp(58px,5.7vw,86px);line-height:1.08;letter-spacing:-.04em}
+.hero #hero-title bdi{white-space:nowrap}
+.hero-actions [data-feature-video]{white-space:nowrap}
+.faq-list p a{color:#89d9c3;text-underline-offset:4px;text-decoration:underline}
+.key-offer:target{border-color:#87dbc3}
+@media(min-width:1101px) and (max-width:1280px){
+  .header .nav{gap:15px}
+  .header .desktop-nav{gap:17px}
+  .header .studio-nav{padding-inline-start:12px}
+  .header .nav-contact{min-width:108px}
+}
+@media(max-width:1100px){
+  .nav .language-link{margin-inline-start:auto}
+  .nav .nav-contact,.nav .menu-toggle{margin-inline-start:0}
+}
+@media(max-width:760px){
+  .hero #hero-title{font-size:clamp(43px,13.1vw,66px)}
+  .hero .hero-lead{font-size:clamp(17px,4.7vw,21px)}
+  .header .nav{gap:12px}
+  .header .language-link{font-size:13px;min-width:30px}
+}
+@media(max-width:375px){
+  .header .nav{gap:7px}
+  .header .brand,.header .brand>span{font-size:18px}
+  .header .brand{gap:6px}
+  .header .brand img{width:27px;height:27px}
+  .header .wrap{width:calc(100% - 26px)}
+}
